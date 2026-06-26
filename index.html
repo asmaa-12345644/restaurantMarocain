@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Website</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ============ NAVBAR ============ -->
+<header class="site-header">
+    <nav class="main-nav">
+        <a href="#home" class="brand">
+            <h1 class="brand-title">
+                <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" fill="#e89e00" viewBox="1 2 22 22">
+                    <path d="M14 2h-2v7h-2V2H8v7H6V2H4v8c0 1.65 1.35 3 3 3h1v9h2v-9h1c1.65 0 3-1.35 3-3zm3 11h1v9h2V3c0-.55-.45-1-1-1-1.65 0-3 1.35-3 3v7c0 .55.45 1 1 1"></path>
+                </svg>
+                <span class="brand-name">Restaurant</span>
+            </h1>
+        </a>
+        <button class="nav-toggler" id="navToggler" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-collapse" id="navCollapse">
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#service" class="nav-link">Service</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="#reservation" class="btn btn-primary nav-cta">Book a Table</a>
+        </div>
+    </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero-header">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-text animate-slide-left">
+                <h1 class="hero-title">Enjoy Our <br> Delicious Meal</h1>
+                <p class="hero-desc">Experience the art of the Moroccan table through fresh ingredients and ancestral recipes. From tender vegetables to aromatic spices, enjoy an authentic journey from our kitchen to your plate.</p>
+                <a href="#reservation" class="btn btn-primary btn-lg">Book a Table</a>
+            </div>
+            <div class="hero-image">
+                <img src="image.png" alt="Plat" class="hero-rotate">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="service" class="section">
+    <div class="container">
+        <div class="service-grid">
+            <div class="service-item animate-fade-up">
+                <i class="fas fa-3x fa-user-tie text-primary"></i>
+                <h5>Master Chefs</h5>
+                <p>Une brigade passionnée qui perpétue le savoir-faire culinaire ancestral avec rigueur et créativité.</p>
+            </div>
+            <div class="service-item animate-fade-up">
+                <i class="fas fa-3x fa-utensils text-primary"></i>
+                <h5>Quality Food</h5>
+                <p>Des plats faits maison préparés avec des produits frais, des viandes locales et des épices sélectionnées.</p>
+            </div>
+            <div class="service-item animate-fade-up">
+                <i class="fas fa-3x fa-cart-plus text-primary"></i>
+                <h5>Online Order</h5>
+                <p>Commandez vos tajines et pastillas préférés en quelques clics et profitez d'un retrait rapide à emporter.</p>
+            </div>
+            <div class="service-item animate-fade-up">
+                <i class="fas fa-3x fa-headset text-primary mb-3"></i>
+                <h5>7 Days Service</h5>
+                <p>Une équipe à votre écoute tous les jours pour vos réservations, vos commandes et vos grands événements.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-images">
+                <img class="zoom-in img-a" src="imgRestaurant/img-restaurant.png" alt="">
+                <img class="zoom-in img-b" src="imgRestaurant/img2-restaurant.png" alt="">
+                <img class="zoom-in img-c" src="imgRestaurant/img3-restaurant.png" alt="">
+                <img class="zoom-in img-d" src="imgRestaurant/img4-restaurant.png" alt="">
+            </div>
+            <div class="about-content">
+                <h5 class="section-title text-start text-primary ff-secondary">About Us</h5>
+                <h1 class="about-title">Welcome To <i class="fas fa-utensils text-primary"></i>Restaurant</h1>
+               <p>Plongez au cœur d’une expérience culinaire unique où les traditions ancestrales du Maroc rencontrent l'excellence contemporaine. Notre restaurant est né de la passion de partager la richesse de notre patrimoine gastronomique, en revisitant avec respect les recettes familiales transmises de génération en génération. Du raffinement d'une Pastilla croustillante à la convivialité d'un Tajine mijoté à la perfection, chaque plat raconte une histoire de partage et de passion.</p>
+                <p>Nous sélectionnons méticuleusement nos ingrédients pour vous garantir une fraîcheur absolue et des saveurs authentiques. Des épices moulues à la main aux viandes locales tendres, notre brigade de passionnés met tout son savoir-faire pour éveiller vos sens. Installez-vous et laissez-vous transporter par l'hospitalité légendaire marocaine, le temps d'un voyage gustatif inoubliable.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h1 class="stat-number text-primary">10</h1>
+                        <div>
+                            <div>Years Of</div>
+                            <h6 class="stat-label">Experience</h6>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <h1 class="stat-number text-primary">8</h1>
+                        <div>
+                            <div>Popular</div>
+                            <h6 class="stat-label">Master chefs</h6>
+                        </div>
+                    </div>
+                </div>
+                <a href="#menu" class="btn btn-primary btn-lg">Read More</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section id="menu" class="section">
+    <div class="container">
+        <div class="section-heading">
+            <h5 class="section-title text-primary ff-secondary">Food Menu</h5>
+            <h1>Most Popular Items</h1>
+        </div>
+        <ul class="menu-tabs" id="menuTabs">
+            <li><a href="#lunch" class="menu-tab active" data-tab="lunch">
+                <i class="fas fa-hamburger fa-2x text-primary"></i>
+                <div><small class="text-primary">Special</small><h6>Lunch</h6></div>
+            </a></li>
+            <li><a href="#dinner" class="menu-tab" data-tab="dinner">
+                <i class="fas fa-utensils fa-2x text-primary"></i>
+                <div><small class="text-primary">Lovely</small><h6>Dinner</h6></div>
+            </a></li>
+            <li><a href="#breakfast" class="menu-tab" data-tab="breakfast">
+                <i class="fas fa-coffee fa-2x text-primary"></i>
+                <div><small class="text-primary">Popular</small><h6>Breakfast</h6></div>
+            </a></li>
+        </ul>
+        <!-- Lunch -->
+        <div class="tab-panel active" id="lunch">
+            <div class="menu-grid">
+                <div class="menu-item"><img src="imgMenu/tajine-poulet.png" alt="">
+                    <div class="menu-text">
+                        <h5><span>Tajine de Poulet aux Citrons Confits</span>
+                            <span class="text-primary">110dhs</span>
+                        </h5>
+                        <small>Poulet mijoté lentement avec des olives rouges, du citron confit et une sauce onctueuse au safran et gingembre.</small>
+                    </div>
+                </div>
+                <div class="menu-item"><img src="imgMenu/couscous.png" alt=""><div class="menu-text"><h5><span>Couscous aux Sept Légumes</span><span class="text-primary">150dhs</span></h5><small>Semoule de blé fine roulée à la main, servie avec de la viande de bœuf tendre et un généreux bouillon de légumes frais du marché.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/rfissa.png" alt=""><div class="menu-text"><h5><span>Rfissa au Poulet Beldi</span><span class="text-primary">170dhs</span></h5><small>Feuilles de msemmen coupées finement, arrosées d'un bouillon parfumé au fenugrec, lentilles et poulet fermier.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/pastilla-poulet.png" alt=""><div class="menu-text"><h5><span>Pastilla au Poulet et Amandes</span><span class="text-primary">200dhs</span></h5><small>Feuilleté croustillant de feuilles de pastilla farci au poulet effiloché, œuf et amandes concassées parfumées à la cannelle.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/tajine-kefta.png" alt=""><div class="menu-text"><h5><span>Tajine de Kefta aux Œufs</span><span class="text-primary">120dhs</span></h5><small>Boulettes de viande hachée épicée, mijotées dans une sauce tomate fraîche aux herbes et surmontées d'œufs pochés.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/salades-marocaines.png" alt=""><div class="menu-text"><h5><span>Assortiment de Salades Marocaines</span><span class="text-primary">100dhs</span></h5><small>Une sélection de salades traditionnelles cuites et fraîches : Zaalouk d'aubergine, Taktouka et carottes marinées m'chermel.</small></div></div>
+            </div>
+        </div>
+        <!-- Dinner -->
+        <div class="tab-panel" id="dinner">
+            <div class="menu-grid">
+                <div class="menu-item"><img src="imgMenu/tanjia.png" alt=""><div class="menu-text"><h5><span>Tanjia Marrakchia</span><span class="text-primary">220dhs</span></h5><small>Morceaux de jarret de bœuf confits de longues heures au cumin, ail, citron confit et pur smen traditionnel.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/tajine-agneau-pruneaux.png" alt=""><div class="menu-text"><h5><span>Tajine d'Agneau aux Pruneaux</span><span class="text-primary">230dhs</span></h5><small>Viande d'agneau ultra-tendre mijotée, surmontée de pruneaux caramélisés à la cannelle et saupoudrée d'amandes frites.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/pastilla-fruits-de-mer.png" alt=""><div class="menu-text"><h5><span>Pastilla aux Fruits de Mer</span><span class="text-primary">250dhs</span></h5><small>Feuilleté garni de crevettes, calamars, poisson blanc et vermicelles chinoises, relevé aux épices marines et champignons.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/seffa-medfouna.png" alt=""><div class="menu-text"><h5><span>Seffa Medfouna au Poulet</span><span class="text-primary">170dhs</span></h5><small>Cheveux d'ange cuits à la vapeur, garnis de poulet savoureux caché (medfoun), décorés de cannelle et sucre glace.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/mechoui.png" alt=""><div class="menu-text"><h5><span>Mechoui d'Épaule d'Agneau</span><span class="text-primary">290dhs</span></h5><small>Épaule d'agneau lentement rôtie au four, à la peau croustillante et chair fondante, servie avec du cumin et du sel.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/mix-grill.png" alt=""><div class="menu-text"><h5><span>Brochettes de Mix-Grill Marocain</span><span class="text-primary">195dhs</span></h5><small>Assortiment de brochettes de kefta grillées, de bœuf et de dinde marinées aux herbes et épices traditionnelles.</small></div></div>
+            </div>
+        </div>
+        <!-- Breakfast -->
+        <div class="tab-panel" id="breakfast">
+            <div class="menu-grid">
+                <div class="menu-item"><img src="imgMenu/petit-dej-fassi.png" alt=""><div class="menu-text"><h5><span>Petit-Déjeuner Fassi Traditionnel</span><span class="text-primary">80dhs</span></h5><small>Khlii (viande confite), œufs, assortiment de jben (fromage frais), olives noires rissolées et huile d'olive extra vierge.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/msemmen.png" alt=""><div class="menu-text"><h5><span>Duo Msemmen & Meloui</span><span class="text-primary">50dhs</span></h5><small>Crêpes feuilletées marocaines servies chaudes, accompagnées d'un mélange de miel pur et de beurre fondu.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/baghrir.png" alt=""><div class="menu-text"><h5><span>Baghrir au Miel et Amlou</span><span class="text-primary">65dhs</span></h5><small>Crêpes marocaines "mille trous" légères, nappées d'Amlou artisanal (pâte d'amandes, huile d'argan et miel).</small></div></div>
+                <div class="menu-item"><img src="imgMenu/harira.png" alt=""><div class="menu-text"><h5><span>Harira Traditionnelle & Dattes</span><span class="text-primary">70dhs</span></h5><small>La célèbre soupe marocaine riche en tomates, lentilles et pois chiches, parfumée à la coriandre, servie avec dattes et chebakia.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/harcha.png" alt=""><div class="menu-text"><h5><span>Harcha au Jben et Thym</span><span class="text-primary">45dhs</span></h5><small>Galettes marocaines à la semoule fine cuites sur plaque, servies avec du fromage traditionnel blanc et une touche de zaatar.</small></div></div>
+                <div class="menu-item"><img src="imgMenu/hassoua.png" alt=""><div class="menu-text"><h5><span>Soupe de Semoule (Hassoua) au Lait</span><span class="text-primary">40dhs</span></h5><small>Velouté réconfortant de semoule fine au lait, parfumé aux graines d'anis (nafaa) et à l'huile d'olive extra.</small></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ RESERVATION ============ -->
+<section id="reservation" class="reservation-section">
+    <div class="reservation-grid">
+        <div class="video-block">
+            <button type="button" class="btn-play" id="btnPlay" aria-label="Play video">
+                <span></span>
+            </button>
+        </div>
+        <div class="reservation-form-block">
+            <div class="reservation-inner">
+                <h5 class="section-title text-start text-primary ff-secondary">Reservation</h5>
+                <h1 class="reservation-title">Book A Table Online</h1>
+                <form>
+                    <div class="form-grid">
+                        <div class="form-floating">
+                            <input type="text" id="name" placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-floating">
+                            <input type="email" id="email" placeholder=" ">
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-floating">
+                            <input type="datetime-local" id="datetime" placeholder=" ">
+                            <label for="datetime">Date & Time</label>
+                        </div>
+                        <div class="form-floating">
+                            <select id="select1">
+                                <option value="1">People 1</option>
+                                <option value="2">People 2</option>
+                                <option value="3">People 3</option>
+                            </select>
+                            <label for="select1">Num Of People</label>
+                        </div>
+                        <div class="form-floating form-full">
+                            <textarea id="message" placeholder=" "></textarea>
+                            <label for="message">Special Request</label>
+                        </div>
+                        <div class="form-full">
+                            <button class="btn btn-primary btn-block" type="submit">Book Now</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section id="team" class="section section-team">
+    <div class="container">
+        <div class="section-heading">
+            <h5 class="section-title text-primary ff-secondary">Team Members</h5>
+            <h1>Our Master Chefs</h1>
+        </div>
+        <div class="team-grid">
+            <div class="team-item">
+                <div class="team-avatar">
+                    <img src="imgTeam/team1.jpg" alt="">
+                </div>
+                <h5>Mohamed El Amrani</h5>
+                <small>Chef Exécutif</small>
+                <div class="team-socials">
+                    <a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="btn-social"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="btn-social"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="team-item"><div class="team-avatar"><img src="imgTeam/team2.jpg" alt=""></div><h5>Fatima-Zahra El Alami</h5><small>Chef Pâtissière</small><div class="team-socials"><a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a><a href="#" class="btn-social"><i class="fab fa-twitter"></i></a><a href="#" class="btn-social"><i class="fab fa-instagram"></i></a></div></div>
+            <div class="team-item"><div class="team-avatar"><img src="imgTeam/team3.jpg" alt=""></div><h5>Youssef Bennani</h5><small>Sous-Chef</small><div class="team-socials"><a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a><a href="#" class="btn-social"><i class="fab fa-twitter"></i></a><a href="#" class="btn-social"><i class="fab fa-instagram"></i></a></div></div>
+            <div class="team-item"><div class="team-avatar"><img src="imgTeam/team4.jpg" alt=""></div><h5>Amine Chraïbi</h5><small>Chef Grillades & Méchoui</small><div class="team-socials"><a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a><a href="#" class="btn-social"><i class="fab fa-twitter"></i></a><a href="#" class="btn-social"><i class="fab fa-instagram"></i></a></div></div>
+            <div class="team-item"><div class="team-avatar"><img src="imgTeam/team5.jpg" alt=""></div><h5>Khadija Drissi</h5><small>Chef Entrées & Salades</small><div class="team-socials"><a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a><a href="#" class="btn-social"><i class="fab fa-twitter"></i></a><a href="#" class="btn-social"><i class="fab fa-instagram"></i></a></div></div>
+            <div class="team-item"><div class="team-avatar"><img src="imgTeam/team6.jpg" alt=""></div><h5>Tarik Tazi</h5><small>Chef Tajines & Plats Traditionnels</small><div class="team-socials"><a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a><a href="#" class="btn-social"><i class="fab fa-twitter"></i></a><a href="#" class="btn-social"><i class="fab fa-instagram"></i></a></div></div>
+            <div class="team-item"><div class="team-avatar"><img src="imgTeam/team7.jpg" alt=""></div><h5>Myriem Ettahri</h5><small>Chef Soupes & Tradition</small><div class="team-socials"><a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a><a href="#" class="btn-social"><i class="fab fa-twitter"></i></a><a href="#" class="btn-social"><i class="fab fa-instagram"></i></a></div></div>
+            <div class="team-item"><div class="team-avatar"><img src="imgTeam/team8.jpg" alt=""></div><h5>Karim Alami</h5><small>Chef Boulanger</small><div class="team-socials"><a href="#" class="btn-social"><i class="fab fa-facebook-f"></i></a><a href="#" class="btn-social"><i class="fab fa-twitter"></i></a><a href="#" class="btn-social"><i class="fab fa-instagram"></i></a></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <h5 class="section-title text-primary ff-secondary">Testimonial</h5>
+            <h1>Our Clients Say!!!</h1>
+        </div>
+        <div class="carousel" id="testimonialCarousel">
+            <div class="carousel-track">
+                <!-- Slide 1 -->
+                <div class="carousel-slide active">
+                    <div class="testimonial-grid">
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i>
+                            <p>Un cadre exceptionnel et une cuisine raffinée. Le Tajine de poulet aux citrons confits était parfaitement assaisonné, fondant à souhait. Le service est attentionné sans être intrusif. Une véritable parenthèse gourmande pour notre client international.</p>
+                            <div class="testimonial-author">
+                                <img src="imgClients/client-1.png" alt="">
+                                <div>
+                                    <h6>Anya Sharma</h6>
+                                    <small>Manager Marketing International</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>Mes collègues et moi cherchions un lieu authentique pour un déjeuner d'affaires, et nous avons été conquis. La Rfissa au poulet beldi est un délice incroyable, un véritable concentré de saveurs traditionnelles. Nous reviendrons sans hésiter.</p><div class="testimonial-author"><img src="imgClients/client-2.png" alt=""><div><h6>Elina Diop</h6><small>Directrice de Cabinet de Conseil</small></div></div></div>
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>Nous sommes venus pour le dîner et avons goûté la Pastilla aux fruits de mer. Un sans-faute ! Le juste équilibre des épices et un feuilleté d'une finesse rare. Le cadre est magnifique et l'accueil très chaleureux. Je recommande vivement !</p><div class="testimonial-author"><img src="imgClients/client-3.png" alt=""><div><h6>Thomas Holand</h6><small>Designer Graphique Freelance</small></div></div></div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <div class="testimonial-grid">
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>Le petit-déjeuner traditionnel est un pur bonheur. Le Baghrir nappé d'Amlou artisanal avec un vrai thé à la menthe m'a rappelé les saveurs de mon enfance. Les produits sont frais et d'une qualité remarquable. Bravo à toute l'équipe !</p><div class="testimonial-author"><img src="imgClients/client-4.png" alt=""><div><h6>Rajesh Mehta</h6><small>Ingénieur Logiciel</small></div></div></div>
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>Idéal pour les déjeuners professionnels. Le service est rapide, discret et très professionnel. Le Couscous aux sept légumes est copieux, parfumé et présenté avec beaucoup d'élégance. Mes invités ont été absolument conquis.</p><div class="testimonial-author"><img src="imgClients/client-5.png" alt=""><div><h6>Kenji Sato</h6><small>Architecte d'Intérieur</small></div></div></div>
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>Nous avons passé une soirée mémorable. L'assortiment de salades marocaines en entrée (mention spéciale pour le Zaalouk) était parfait pour commencer. L'attention portée aux détails par les serveurs rend l'expérience vraiment unique.</p><div class="testimonial-author"><img src="imgClients/client-6.png" alt=""><div><h6>Sarah Mansouri</h6><small>Directrice Financière</small></div></div></div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-slide">
+                    <div class="testimonial-grid">
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>Nous avons fêté l'anniversaire de ma mère ici et commandé le Méchoui d'épaule d'agneau ainsi que la Pastilla au poulet. Tout le monde a adoré. Les portions sont généreuses et le goût est digne des plus grands buffets familiaux.</p><div class="testimonial-author"><img src="imgClients/client-7.png" alt=""><div><h6>Layla Al-Mansoor</h6><small>Enseignante Chercheuse</small></div></div></div>
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>La Harira accompagnée de dattes et de chebakia est un délice absolu, particulièrement réconfortante. Le personnel est d'une gentillesse incroyable et vous fait vous sentir comme à la maison dès que vous passez la porte.</p><div class="testimonial-author"><img src="imgClients/client-8.png" alt=""><div><h6>Mei-Ling Zhou</h6><small>Consultant en Stratégie Digitale</small></div></div></div>
+                        <div class="testimonial-item"><i class="fas fa-quote-right fa-3x text-primary"></i><p>Que ce soit pour un Msemmen croustillant le matin ou un Tajine de Kefta fumant au déjeuner, la régularité et la qualité sont toujours au rendez-vous. Le rapport qualité-prix est excellent pour un restaurant de ce standing.</p><div class="testimonial-author"><img src="imgClients/client-9.png" alt=""><div><h6>Anna Connor</h6><small>Analyste d'Investissement</small></div></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-indicators" id="carouselIndicators">
+                <button class="active" data-slide="0" aria-label="Slide 1"></button>
+                <button data-slide="1" aria-label="Slide 2"></button>
+                <button data-slide="2" aria-label="Slide 3"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="contact" class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4 class="section-title text-start text-primary ff-secondary">Company</h4>
+                <a href="#about" class="footer-link">About</a>
+                <a href="#contact" class="footer-link">Contact Us</a>
+                <a href="#reservation" class="footer-link">Reservation</a>
+                <a href="#about" class="footer-link">Privacy Policy</a>
+                <a href="#about" class="footer-link">Terms &amp; Condition</a>
+            </div>
+            <div>
+                <h4 class="section-title text-start text-primary ff-secondary">Contact</h4>
+                <p><i class="fas fa-map-marker-alt text-primary"></i> Casablanca, Morocco</p>
+                <p><i class="fas fa-phone-alt text-primary"></i> +212 627080497</p>
+                <p><i class="fas fa-envelope text-primary"></i> Info@example.com</p>
+                <div class="footer-socials">
+                    <a href="#" class="btn-social-outline"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="btn-social-outline"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="btn-social-outline"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="btn-social-outline"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="section-title text-start text-primary ff-secondary">Opening</h4>
+                <h5 class="footer-hour">Monday - Saturday</h5>
+                <p>9AM - 9PM</p>
+                <h5 class="footer-hour">Sunday</h5>
+                <p>10AM - 8PM</p>
+            </div>
+            <div>
+                <h4 class="section-title text-start text-primary ff-secondary">Newsletter</h4>
+                <p>Abonnez-vous à notre newsletter et recevez en exclusivité nos offres spéciales, nos nouvelles recettes et les événements à venir au restaurant.</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Votre Email">
+                    <button class="btn btn-primary">S'inscrire</button>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; <a href="#home" class="text-primary">Restaurant</a>, All Right Reserved. Designed By Asmaa Elasri
+        </div>
+    </div>
+</footer>
+
+<!-- Modal video -->
+<div class="modal" id="videoModal">
+    <div class="modal-dialog">
+        <div class="modal-header">
+            <h5>Youtube Video</h5>
+            <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+        </div>
+        <div class="modal-body">
+            <div class="ratio-16x9"><iframe id="videoFrame" src="" allowfullscreen allow="autoplay"></iframe></div>
+        </div>
+    </div>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
